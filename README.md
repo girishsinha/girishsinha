@@ -19,7 +19,7 @@ You can click the Preview link to take a look at your changes.
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=girishsinha&theme=transparent&hide_border=true&include_all_commits=false&count_private=false)<br/>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=girishsinha&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=girishsinha&limit=5&theme=transparent&combine_all_yearly_contributions=true)
